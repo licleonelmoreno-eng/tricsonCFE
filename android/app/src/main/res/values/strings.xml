@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TRICSON CFE</string>
+    <string name="accessibility_description">TRICSON CFE usa el servicio de accesibilidad para copiar datos capturados en TRICSON hacia los campos de AMobile, facilitando el llenado sin necesidad de escribir dos veces la misma informacion.</string>
+</resources>
